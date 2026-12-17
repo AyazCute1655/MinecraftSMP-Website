@@ -1,0 +1,2 @@
+# MinecraftSMP-Website
+MinecraftSMP website
